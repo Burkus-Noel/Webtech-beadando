@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>PROJECT: ECHOES - Anomaly Report</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="main-menu">
+        <a href="index.html">Mainpage</a> |
+        <a href="records.html">Records</a> |
+        <a href="cipher.html">Cipher</a> |
+        <a href="report.html">Anomaly report</a>
+    </nav>
+
+    <div class="container">
+        <h2>Anomaly report form</h2>
+        <form id="arg-form" novalidate>
+            <label for="username">Agent name:</label><br>
+            <input type="text" id="username" name="username"><br>
+            <span class="error-msg" id="err-username"></span><br>
+
+            <label for="details">Anomaly description</label><br>
+            <textarea id="details" name="details" rows="4"></textarea><br>
+            <span class="error-msg" id="err-details"></span><br>
+
+            <p>Threat level</p>
+            <input type="radio" id="low" name="threat" value="Medium" checked>
+            <label for="low">Medium</label>
+            <input type="radio" id="high" name="threat" value="High">
+            <label for="high">High</label>
+            
+            <br><br>
+
+            <label for="anomaly-color">Color of aura</label>
+            <input type="color" id="anomaly-color" name="anomaly-color" value="#ff0000"><br><br>
+
+            <label for="event-date">Date:</label>
+            <input type="date" id="event-date" name="event-date"><br><br>
+
+            <input type="checkbox" id="confirm" name="confirm">
+            <label for="confirm">I hereby confirm that these informations are true</label><br>
+            <span class="error-msg" id="err-confirm"></span><br><br>
+
+            <button type="submit" class="custom-btn">Send</button>
+            <button type="reset" class="custom-btn">Reset</button>
+        </form>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
